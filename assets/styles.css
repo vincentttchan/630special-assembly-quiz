@@ -260,34 +260,23 @@ button {
   background-color: #efede8;
   background-position: center;
   background-size: cover;
-  filter: grayscale(0.18) saturate(0.65);
+  filter: saturate(0.96) contrast(0.98);
 }
 
 .image-security {
-  background-image: url("./security-archive.svg");
+  background-image: url("./security-archive.jpg");
 }
 
 .image-history {
-  background-image: url("./history-archive.svg");
+  background-image: url("./history-archive.jpg");
 }
 
 .image-hongkong {
-  background-image: url("./hongkong-archive.svg");
+  background-image: url("./hongkong-archive.jpg");
 }
 
 .image-panel::after {
-  content: attr(data-caption);
-  position: absolute;
-  left: 18px;
-  right: 18px;
-  bottom: 18px;
-  padding: 12px;
-  border-radius: 10px;
-  background: rgba(255, 255, 255, 0.88);
-  color: var(--muted);
-  font-size: 0.82rem;
-  font-weight: 800;
-  backdrop-filter: blur(10px);
+  display: none;
 }
 
 .question-panel {
