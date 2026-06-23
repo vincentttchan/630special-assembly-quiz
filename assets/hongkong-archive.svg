@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="香港特區成立資料視覺">
+  <rect width="900" height="900" fill="#fbf2df"/>
+  <path d="M0 610 120 520l92 54 118-122 102 83 130-162 120 150 92-60 126 96v341H0Z" fill="#bf9340" opacity=".86"/>
+  <path d="M0 690 145 600l92 58 115-90 96 76 120-126 115 120 80-42 137 82v222H0Z" fill="#a5141a"/>
+  <path d="M90 690h66v-92h88v92h76V548h82v142h92V504h88v186h82V570h84v120h62v110H90Z" fill="#f7efe1" opacity=".94"/>
+  <circle cx="668" cy="220" r="118" fill="none" stroke="#a5141a" stroke-width="8" opacity=".45"/>
+  <path d="M668 122c28 54 25 93-8 119 46-1 76 18 91 58-54-13-86-3-100 31-15-43-42-63-82-60 37-28 49-63 34-105 30 21 52 18 65-43Z" fill="#a5141a" opacity=".9"/>
+  <path d="M120 188h255M120 232h190" stroke="#bf9340" stroke-width="12" stroke-linecap="round"/>
+</svg>

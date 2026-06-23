@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="香港國安法資料視覺">
+  <rect width="900" height="900" fill="#ead6aa"/>
+  <path d="M0 690 900 120v780H0Z" fill="#a5141a"/>
+  <path d="M0 760 900 335v565H0Z" fill="#6f0d12" opacity=".72"/>
+  <path d="M105 705h690v64H105z" fill="#f7efe1" opacity=".95"/>
+  <path d="M160 642h580v42H160z" fill="#bf9340"/>
+  <path d="M250 596h400v38H250z" fill="#f7efe1"/>
+  <path d="M320 548h260v38H320z" fill="#bf9340"/>
+  <circle cx="680" cy="235" r="96" fill="none" stroke="#f7efe1" stroke-width="6" opacity=".7"/>
+  <path d="M680 158 735 235 680 312 625 235Z" fill="none" stroke="#bf9340" stroke-width="5"/>
+  <path d="M96 178h260M96 220h190M96 262h230" stroke="#f7efe1" stroke-width="8" opacity=".35"/>
+</svg>
